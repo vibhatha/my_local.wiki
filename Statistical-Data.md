@@ -146,3 +146,8 @@ Education Data | Educational attainment levels
 Government & Elections | Parliamentary & Presidential election results
 Population Demographics | Age, gender, ethnicity, religion, marital status
 Social & Household Data | Housing, infrastructure, energy, waste, household size
+
+
+## References
+
+1. https://github.com/vibhatha/gig-data
